@@ -12,6 +12,18 @@ import { Kubernetes } from "@/components/ui/svgs/kubernetes";
 import { Java } from "@/components/ui/svgs/java";
 import { Csharp } from "@/components/ui/svgs/csharp";
 
+interface HackathonLink {
+  icon: React.ReactNode;
+  title: string;
+  href: string;
+}
+
+interface ProjectLink {
+  icon: React.ReactNode;
+  type: string;
+  href: string;
+}
+
 export const DATA = {
   name: "Atharv Sameer Pednekar",
   initials: "AP",
@@ -114,7 +126,7 @@ export const DATA = {
       description:
         "A web-based Hotel Management System featuring a dual login module for guests and admins. The system includes real-time room availability, booking management, staff control, and dynamic pricing for admins. Emphasized multi-user workflows and backend optimization to ensure efficient and seamless hotel operations.",
       technologies: ["HTML", "CSS", "JavaScript", "PHP", "MySQL", "XAMPP"],
-      links: [],
+      links: [] as ProjectLink[],
       image: "",
       video: "",
       gradient: "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
@@ -127,7 +139,7 @@ export const DATA = {
       description:
         "A dynamic, real-time news platform providing the latest global updates on business, technology, sports, and entertainment. This project combines responsive design with efficient data fetching to deliver a seamless news experience across devices. Built with scalability and user engagement in mind.",
       technologies: ["HTML", "CSS", "JavaScript", "PHP", "MySQL"],
-      links: [],
+      links: [] as ProjectLink[],
       image: "",
       video: "",
       gradient: "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
@@ -140,7 +152,7 @@ export const DATA = {
       description:
         "A C++ console-based application for booking bus tickets. Allows users to select their destination, choose a bus, enter passenger details, and generate a ticket. The program saves the ticket information to a text file for future reference.",
       technologies: ["C", "C++"],
-      links: [],
+      links: [] as ProjectLink[],
       image: "",
       video: "",
       gradient: "linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)",
@@ -155,7 +167,7 @@ export const DATA = {
         "Secured 2nd place in the Avishkar 2024 hackathon hosted at PCCE Goa. Developed an innovative solution that impressed the judges with its technical implementation and practical application.",
       image: "",
       win: "2nd Place",
-      links: [],
+      links: [] as HackathonLink[],
     },
     {
       title: "Quark 2023 - National Level Hackathon",
@@ -165,7 +177,7 @@ export const DATA = {
         "Participated in an exhilarating 24-hour sprint, competing with top teams from across India. Developed a cutting-edge carpooling app integrating Reclaim Protocol for driver authenticity verification. Implemented exciting features such as live tracking and real-time ride posting to enhance user experience.",
       image: "",
       win: "4th Place",
-      links: [],
+      links: [] as HackathonLink[],
     },
     {
       title: "Infosys Springboard Internship",
@@ -174,7 +186,7 @@ export const DATA = {
       description:
         "Completed an intensive 40-day internship program where I built a voice-based email assistant using machine learning models. Learned to develop ML models from scratch and implemented advanced natural language processing features to create an intelligent voice-controlled email management system.",
       image: "",
-      links: [],
+      links: [] as HackathonLink[],
     },
   ],
 } as const;
